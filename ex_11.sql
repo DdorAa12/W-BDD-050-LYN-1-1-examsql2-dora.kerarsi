@@ -1,0 +1,1 @@
+select name as "Nom du genre", count(id) as "Nombre de films" from genre join movie_genre on genre.id = movie_genre.id_genre group by movie_genre.id_genre order by "Nombre de films" asc, "nom du genre" desc;
